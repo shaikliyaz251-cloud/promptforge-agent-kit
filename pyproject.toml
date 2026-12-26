@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptforge-agent-kit"
+version = "0.1.0"
+description = "Local toolkit for compiling and reviewing structured AI agent prompts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+promptforge = "promptforge.__main__:main"
+
+[tool.setuptools]
+packages = ["promptforge"]
